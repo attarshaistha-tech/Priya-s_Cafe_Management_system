@@ -1,0 +1,6 @@
+{
+  "name": "Priya's Cafe Management System",
+  "description": "Interactive developer portal, architecture suite, and live simulation of a FastAPI + PostgreSQL restaurant management system for Indian cafes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
